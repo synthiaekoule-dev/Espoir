@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Résultats des étudiants</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="accueil.html">Accueil</a>
+        <a href="saisie.html">Saisie des notes</a>
+        <a href="resultats.html">Résultats</a>
+    </nav>
+
+    <main>
+        <h1>Liste des étudiants</h1>
+        <table id="tableResultats">
+            <thead>
+                <tr>
+                    <th>Nom</th>
+                    <th>Note 1</th>
+                    <th>Note 2</th>
+                    <th>Moyenne</th>
+                    <th>Décision</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- rempli dynamiquement par JavaScript -->
+            </tbody>
+        </table>
+
+        <button id="btnSupprimerTout">Supprimer tous les étudiants</button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

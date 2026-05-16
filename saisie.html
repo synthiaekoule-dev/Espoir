@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saisie des notes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="accueil.html">Accueil</a>
+        <a href="saisie.html">Saisie des notes</a>
+        <a href="resultats.html">Résultats</a>
+    </nav>
+
+    <main>
+        <h1>Saisie des notes de l’étudiant</h1>
+
+        <form id="formNotes">
+            <label>Nom : <input type="text" id="nom" required></label><br><br>
+
+            <label>Note 1 : <input type="number" id="note1" min="0" max="20" step="0.1" required></label><br><br>
+
+            <label>Note 2 : <input type="number" id="note2" min="0" max="20" step="0.1" required></label><br><br>
+
+            <button type="submit">Sauvegarder l’étudiant</button>
+        </form>
+
+        <div id="resultatInstantane"></div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
